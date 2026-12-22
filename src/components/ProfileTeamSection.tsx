@@ -124,8 +124,8 @@ export default function ProfileTeamSection() {
     <>
       <style>{`
         .team-fabric-container {
-          width: 100vw;
-          max-width: 100vw;
+          width: 100%;
+          max-width: 1240px;
           min-height: 900px;
           height: 900px;
           margin: 0 auto;
@@ -162,6 +162,8 @@ export default function ProfileTeamSection() {
         }
         .team-fabric-grid {
           width: 100%;
+          max-width: 1100px;
+          margin: 0 auto;
           position: relative;
           min-height: 900px;
           display: flex;

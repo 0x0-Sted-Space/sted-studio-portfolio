@@ -157,7 +157,7 @@ export default async function Home({ params }: { params: { locale: string } }) {
 	return (
 		<Flex
 			fillWidth gap="xl"
-			direction="column" alignItems="center" style={{paddingLeft: 0, paddingRight: 0, marginLeft: 0, marginRight: 0}}>
+			direction="column" alignItems="center" style={{paddingLeft: "clamp(16px, 8vw, 160px)", paddingRight: "clamp(16px, 8vw, 160px)", marginLeft: 0, marginRight: 0}}>
 			<script
 				type="application/ld+json"
 				suppressHydrationWarning
